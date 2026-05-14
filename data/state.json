@@ -1,0 +1,153 @@
+{
+  "raceName": "Race Timekeeping System",
+  "cps": [
+    {
+      "id": "CP01",
+      "name": "Start Gate",
+      "kmMark": "0 km",
+      "expectedGap": "—",
+      "marshalToken": "415cc8e8f4"
+    },
+    {
+      "id": "CP02",
+      "name": "Checkpoint 2",
+      "kmMark": "8 km",
+      "expectedGap": "30–120 min",
+      "marshalToken": "c55343210b"
+    },
+    {
+      "id": "CP03",
+      "name": "Checkpoint 3",
+      "kmMark": "16 km",
+      "expectedGap": "30–120 min",
+      "marshalToken": "f8165b3947"
+    },
+    {
+      "id": "CP04",
+      "name": "Checkpoint 4",
+      "kmMark": "24 km",
+      "expectedGap": "30–120 min",
+      "marshalToken": "8d7426ffc8"
+    },
+    {
+      "id": "CP05",
+      "name": "Checkpoint 5",
+      "kmMark": "32 km",
+      "expectedGap": "30–120 min",
+      "marshalToken": "8ec4a0eff8"
+    },
+    {
+      "id": "CP06",
+      "name": "Checkpoint 6",
+      "kmMark": "40 km",
+      "expectedGap": "30–120 min",
+      "marshalToken": "7901eacfcd"
+    },
+    {
+      "id": "CP07",
+      "name": "Checkpoint 7",
+      "kmMark": "48 km",
+      "expectedGap": "30–120 min",
+      "marshalToken": "f5d2c28d02"
+    },
+    {
+      "id": "CP08",
+      "name": "Checkpoint 8",
+      "kmMark": "56 km",
+      "expectedGap": "30–120 min",
+      "marshalToken": "860e3315b7"
+    },
+    {
+      "id": "CP09",
+      "name": "Checkpoint 9",
+      "kmMark": "64 km",
+      "expectedGap": "30–120 min",
+      "marshalToken": "30f71940e9"
+    },
+    {
+      "id": "CP10",
+      "name": "Checkpoint 10",
+      "kmMark": "72 km",
+      "expectedGap": "30–120 min",
+      "marshalToken": "5b3a84d7c5"
+    },
+    {
+      "id": "CP11",
+      "name": "Finish Line",
+      "kmMark": "80 km",
+      "expectedGap": "30–120 min",
+      "marshalToken": "8dc0cc7fc5"
+    }
+  ],
+  "racers": [
+    {
+      "bib_number": "101",
+      "first_name": "Priya",
+      "last_name": "Sharma",
+      "category": "Elite Women",
+      "team": "Kathmandu RC",
+      "emergency_phone": "+977-9841000001",
+      "gender": "F",
+      "dns": false,
+      "notes": "",
+      "imported_at": "2026-05-14T07:21:55.862Z"
+    },
+    {
+      "bib_number": "102",
+      "first_name": "Rajan",
+      "last_name": "Thapa",
+      "category": "Elite Men",
+      "team": "Pokhara Trail",
+      "emergency_phone": "+977-9841000002",
+      "gender": "M",
+      "dns": false,
+      "notes": "",
+      "imported_at": "2026-05-14T07:21:55.862Z"
+    }
+  ],
+  "splits": [
+    {
+      "id": 1,
+      "bib_number": "101",
+      "cp_id": "CP01",
+      "cp_name": "Start Gate",
+      "server_timestamp": "2026-05-14T07:21:57.695Z",
+      "device_timestamp": "2026-05-14T10:00:00.000Z",
+      "is_offline_sync": false,
+      "marshal_id": "415cc8e8f4",
+      "is_deleted": false
+    }
+  ],
+  "audits": [
+    {
+      "id": 1,
+      "action": "import_roster",
+      "entity": "racers",
+      "after": {
+        "count": 2
+      },
+      "at": "2026-05-14T07:21:55.862Z"
+    },
+    {
+      "id": 2,
+      "action": "create_split",
+      "entity": "splits",
+      "after": {
+        "id": 1,
+        "bib_number": "101",
+        "cp_id": "CP01",
+        "cp_name": "Start Gate",
+        "server_timestamp": "2026-05-14T07:21:57.695Z",
+        "device_timestamp": "2026-05-14T10:00:00.000Z",
+        "is_offline_sync": false,
+        "marshal_id": "415cc8e8f4",
+        "is_deleted": false
+      },
+      "at": "2026-05-14T07:21:57.695Z"
+    }
+  ],
+  "lastIds": {
+    "split": 1,
+    "audit": 2
+  }
+}

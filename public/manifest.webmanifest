@@ -1,0 +1,10 @@
+{
+  "name": "Race Timekeeping System",
+  "short_name": "Timekeeping",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#08111f",
+  "theme_color": "#08111f",
+  "icons": []
+}
